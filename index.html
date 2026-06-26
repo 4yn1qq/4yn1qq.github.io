@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="個人自我介紹電子名片">
+  <title data-i18n="metaTitle">楊予慈 | 個人電子名片</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="dot-field dot-field-one" aria-hidden="true"></div>
+  <div class="dot-field dot-field-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Home">
+      <span class="brand-mark">YC</span>
+      <span data-i18n="brandName">楊予慈</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#work" data-i18n="navWork">專長</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="controls" aria-label="Page controls">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="icon-sun" aria-hidden="true"></span>
+        <span class="icon-moon" aria-hidden="true"></span>
+      </button>
+      <button class="text-button" id="langToggle" type="button" aria-label="切換語言">EN</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="heroEyebrow">個人電子名片</p>
+        <h1 data-i18n="heroName">楊予慈</h1>
+        <p class="hero-title" data-i18n="heroTitle">吉他手 / 鼓手</p>
+        <p class="hero-description" data-i18n="heroDescription">
+          我帶你去我最愛的地方。
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-action" href="mailto:hello@4yn1qq.studio" data-i18n="heroAction">寄信給我</a>
+          <a class="secondary-action" href="https://www.instagram.com/4yn1qq/" target="_blank" rel="noreferrer">
+            <span data-i18n="instagramLabel">@4yn1qq</span>
+          </a>
+        </div>
+      </div>
+
+      <aside class="profile-card reveal" aria-label="Profile summary">
+        <div class="portrait">
+          <img class="portrait-photo" src="https://cdn.imweb.me/upload/S20250313063b0eb8f8fc9/a6c3aa0a70215.jpg" alt="楊予慈頭貼">
+        </div>
+        <div class="profile-meta">
+          <p data-i18n="profileStatus">樂團計畫</p>
+          <h2 data-i18n="profileRole">十七號出口</h2>
+          <dl>
+            <div>
+              <dt data-i18n="profileLocationLabel">地點</dt>
+              <dd data-i18n="profileLocation">臺北，2026</dd>
+            </div>
+            <div>
+              <dt data-i18n="profileStyleLabel">風格</dt>
+              <dd data-i18n="profileStyle">Indie Rock / Dream Pop</dd>
+            </div>
+            <div>
+              <dt data-i18n="profileStatusLabel">狀態</dt>
+              <dd data-i18n="profileBandStatus">首張 Demo 製作中</dd>
+            </div>
+          </dl>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section-shell info-grid" id="about">
+      <article class="info-panel reveal">
+        <p class="section-kicker" data-i18n="aboutKicker">About</p>
+        <h2 data-i18n="aboutTitle">在城市邊緣，把吉他和鼓聲留成出口。</h2>
+        <p data-i18n="aboutBody">
+          十七號出口是一個從臺北開始的樂團計畫，暫時用假資料記錄：吉他、鼓、低頻與一點點夜晚的噪音，寫給正在路上的人。
+        </p>
+      </article>
+
+      <article class="info-panel reveal">
+        <p class="section-kicker" data-i18n="detailsKicker">Details</p>
+        <ul class="detail-list">
+          <li><span data-i18n="detailOneLabel">Instagram</span><strong>@4yn1qq</strong></li>
+          <li><span data-i18n="detailTwoLabel">Line ID</span><strong>4yn1qq.design</strong></li>
+          <li><span data-i18n="detailThreeLabel">所在地</span><strong data-i18n="detailThreeValue">臺北，2026</strong></li>
+          <li><span data-i18n="detailFourLabel">樂團定位</span><strong data-i18n="detailFourValue">吉他 / 鼓 / 現場演出</strong></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section-shell" id="work">
+      <div class="section-heading reveal">
+        <p class="section-kicker" data-i18n="skillsKicker">Specialties</p>
+        <h2 data-i18n="skillsTitle">把路口、夜車與心跳做成聲音。</h2>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill-card reveal">
+          <span>01</span>
+          <h3 data-i18n="skillOneTitle">吉他聲線</h3>
+          <p data-i18n="skillOneBody">乾淨刷弦、延遲音牆與簡單旋律，做出像夜晚街燈一樣的段落。</p>
+        </article>
+        <article class="skill-card reveal">
+          <span>02</span>
+          <h3 data-i18n="skillTwoTitle">鼓組節奏</h3>
+          <p data-i18n="skillTwoBody">穩定、直接、有呼吸感的鼓點，讓歌曲可以往前走，也可以突然停下來。</p>
+        </article>
+        <article class="skill-card reveal">
+          <span>03</span>
+          <h3 data-i18n="skillThreeTitle">現場企劃</h3>
+          <p data-i18n="skillThreeBody">小型演出、練團 Demo 與視覺紀錄，先把十七號出口慢慢做成真的地方。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell contact-band reveal" id="contact">
+      <div>
+        <p class="section-kicker" data-i18n="contactKicker">Contact</p>
+        <h2 data-i18n="contactTitle">有想一起整理成形的企劃嗎？</h2>
+      </div>
+      <a class="primary-action" href="mailto:hello@4yn1qq.studio" data-i18n="contactAction">hello@4yn1qq.studio</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footerText">© 2026 楊予慈。以簡約、柔和與清楚為核心。</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
